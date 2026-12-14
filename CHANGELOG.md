@@ -70,3 +70,7 @@ Releases are managed automatically by [semantic-release](https://semantic-releas
 based on the [Conventional Commits](https://www.conventionalcommits.org/) history.
 
 ## [Unreleased]
+
+### Security
+
+- Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
